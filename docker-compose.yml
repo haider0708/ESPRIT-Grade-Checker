@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  esprit-monitor:
+    image: esprit-grades-monitor:latest
+    container_name: esprit-grades-monitor
+    restart: unless-stopped
+    volumes:
+      # Mount your .env file here
+      - ./.env:/app/.env:ro
+      # Persist grades data
+      - ./data:/app/data
+    environment:
+      - TZ=Africa/Tunis
+    # Optional: limit resources
+    deploy:
+      resources:
+        limits:
+          cpus: '4.0'
+          memory: 4G
+        reservations:
+          cpus: '2.0'
+          memory: 2G

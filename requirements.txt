@@ -1,0 +1,9 @@
+# Python dependencies
+selenium==4.21.0
+webdriver-manager==4.0.2
+python-dotenv==1.2.1
+
+# System requirements (install separately):
+# - Google Chrome browser (https://www.google.com/chrome/)
+# - Python 3.10 or higher
+

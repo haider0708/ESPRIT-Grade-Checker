@@ -1,0 +1,14 @@
+# Don't copy these to Docker image
+.env
+grades_data.json
+*.pyc
+__pycache__
+.git
+.gitignore
+README.md
+.DS_Store
+*.log
+data/
+venv/
+env/
+.venv/
